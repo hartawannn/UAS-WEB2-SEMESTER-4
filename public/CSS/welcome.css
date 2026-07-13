@@ -1,0 +1,16 @@
+body {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                url("https://sma3.pppkpetra.sch.id/wp-content/uploads/2022/10/Gedung-Sekolah-2.jpg") no-repeat center center/cover !important;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    display: flex;
+    align-items: flex-start;    /* dari atas, bukan tengah */
+    justify-content: center;
+    padding-top: 80px;          /* ruang untuk menu di atas */
+    margin: 0;
+}
+
+/* Hapus body::before dan html,body yang tidak perlu */
